@@ -23,7 +23,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-fx_#+n)%k*sw0x+1ctz748a+&-72hfk0w!)t!6jl@=**jg(gz^'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
 ALLOWED_HOSTS = ['url-shortner-n2i3.onrender.com', '127.0.0.1', 'localhost']
 
